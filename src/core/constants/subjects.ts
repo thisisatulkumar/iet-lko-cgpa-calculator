@@ -12,6 +12,7 @@ const COMMON_SUBJECTS_YEAR1_PHYSICS: Subject[] = [
   { name: "EE", credits: 3 },
   { name: "PPS", credits: 3 },
   { name: "EVS", credits: 3 },
+  { name: "IKS", credits: 0 },
   { name: "Physics Lab", credits: 1 },
   { name: "EE Lab", credits: 1 },
   { name: "PPS Lab", credits: 1 },
@@ -37,11 +38,12 @@ const SUBJECTS_SEMESTER3_REGULAR_AND_SF: Subject[] = [
   { name: "DSA", credits: 4 },
   { name: "DLCO", credits: 4 },
   { name: "DSTL", credits: 4 },
+  { name: "CSS", credits: 0 },
+  { name: "Research", credits: 0 },
   { name: "DSA Lab", credits: 1 },
   { name: "DLCO Lab", credits: 1 },
   { name: "Linux Lab", credits: 1 },
   { name: "Mini Proj", credits: 1 },
-  { name: "CSS", credits: 0 },
 ];
 
 export const CURRICULUM: {
