@@ -26,6 +26,7 @@ const COMMON_SUBJECTS_YEAR1_CHEMISTRY: Subject[] = [
   { name: "ECE", credits: 3 },
   { name: "Mechanical", credits: 3 },
   { name: "Soft Skills", credits: 3 },
+  { name: "AI", credits: 0 },
   { name: "Chem Lab", credits: 1 },
   { name: "ECE Lab", credits: 1 },
   { name: "English Lab", credits: 1 },
